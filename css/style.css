@@ -1,0 +1,282 @@
+@charset "utf-8";
+* {
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+img {
+    width: 100%;
+}
+li {
+    list-style: none;
+}
+a {
+    text-decoration: none;
+}
+.logo{
+    font-weight: bolder;
+}
+header{
+    background-image: linear-gradient(rgba(7, 47, 69, 0.6), rgba(7, 47, 69, 0.6)),url(../Images/Background/imgi_42_2151264503-2-min.jpg);
+    height: 680px;
+    background-position: center;
+    background-size: cover;
+      border-radius: 0px 0px 150px 150px;
+}
+.bars-color{
+    color: lime;
+}
+.home-section:hover {
+  color: lime !important;
+}
+.touch-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #D0FF65;
+    border-radius: 20px;
+    width: 150px;
+    height: 40px;
+}
+.touch-btn:hover{
+    background-color: greenyellow;
+}
+.Enquire-btn,
+.view-btn{
+    width: 180px;
+    height: 45px;
+    background-color: #D0FF65;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 50px;
+}
+.view-btn{
+    background-color: lightgray;
+}
+.solid{
+    position: relative;
+    bottom: 90px;
+}
+.icons{
+     width: 50px;
+    height: 50px;
+    background-color: #033231;
+    color: #D0FF65;
+    border-radius: 50%;
+}
+.about-img-1{
+    width: 280px;
+}
+.about-img-2{
+    position: relative;
+    width: 180px;
+    left: 90px;
+    bottom: 80px;
+    width: 200px;
+}
+.tick{
+    background-color: #033231;
+    color: #D0FF65;
+    border-radius: 50%;
+}
+.service-sec{
+    background-color: #F6F7F7;
+}
+.construct-sec{
+    background-color: white;
+    width: 230px;
+    height: 300px;
+    position: relative;
+    left: 25px;
+    bottom: 130px;
+}
+.view{
+    background-color: #c4f05c;
+    height: 35px;
+    width: 200px;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.build-sec{
+    background-image: linear-gradient(rgba(7, 47, 69, 0.6), rgba(7, 47, 69, 0.6)), url(../Images/Background/imgi_49_CTA-Image.png);
+    background-position: center;
+    background-size: cover;
+    height: 320px;
+    color: white;
+}
+.customer{
+    background-color: #dbdfdf;
+}
+.customer-sec{
+    background-color: white;
+}
+.customer-sec h4{
+    font-size: 15px;
+}
+.customer-sec p{
+    font-size: 14px;
+}
+.Trusted p{
+    font-size: 14px;
+}
+.term{
+    background-color: #CBFF54;
+    width: 160px;
+    height: 60px;
+    position: relative;
+    bottom: 60px;
+}
+.term p{
+    font-size: 19px;
+    padding-left: 20px;
+}
+.brikly{
+    background-color: #F6F7F7;
+}
+.apart{
+    background-color: white;
+    width: 300px;
+}
+.apart i{
+    color:#c4f05c;
+    background-color: #033231;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+}
+.foot-sec{
+    background-color: #033231;
+}
+.foot-div{
+background-color: #c4f05c;
+}
+.foot-div p{
+    font-size: 13px;
+}
+.foot-div nav{
+    background-color:#033231;
+    width: 140px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.foot-div nav a{
+    color: #c4f05c;
+}
+.foot-p{
+    color: rgb(18, 17, 17);
+}
+.foot-icon i{
+    background-color:#c4f05c;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    color: #033231;
+}
+.foot-img img{
+    width: 30%;
+}
+.foot-img p{
+    font-size: 15px;
+    padding-bottom: 10px;
+    color: darkgray;
+}
+.foot-main ul li a{
+    font-size: 14px;
+}
+.contact-foot p{
+    font-size: 14px;
+    color: darkgray;
+}
+.Copyright p,
+.Copyright a{
+    font-size: 14px;
+}
+@media (min-width: 768px){
+    .solid{
+        bottom: 150px;
+    }
+    .solid-font{
+        font-size: 20px;
+    }
+    .about-img-1{
+        width: 300px;
+    }
+    .construct-sec{
+        width: 180px;
+        height: 350px;
+        position: relative;
+        left: 17px;
+    }
+    .customer-sec{
+        width: 220px;
+    }
+    .foot-img img{
+    width: 50%;
+}
+}
+
+@media (min-width:992px){
+    .about-img-1{
+        width: 550px;
+    }
+    .about-img-2{
+    position: relative;
+    left: 360px;
+    bottom: 140px;
+    width: 250px;
+    }
+    .partner{
+        font-size: 50px;
+    }
+    .construct-sec{
+           width: 320px;
+        height: 350px;
+        position: relative;
+        left: 30px;
+    }
+    .full{
+        font-size: 60px;
+        padding-left: 300px;
+        padding-right: 300px;
+    }
+    .customer-sec{
+        width: 380px;
+    }
+    .our {
+        font-size: 50px;
+    }
+    .Trusted h3{
+        font-size: 55px;
+    }
+    .Trusted h4{
+        font-size: 30px;
+    }
+    .Trusted span{
+        font-size: 20px;
+    }
+    .Trusted img{
+        height: 650px;
+    }
+    .term{
+        bottom: 150px;
+        right: 40px;
+        height: 80px;
+    }
+    .brikly h3{
+        font-size: 60px;
+    }
+    .foot-div{
+        width: 1050px;
+        position: relative;
+        left: 150px;
+    }
+
+}
